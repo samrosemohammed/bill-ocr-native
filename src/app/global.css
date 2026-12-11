@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 255 255 255;
+    --foreground: 9 11 12;
+    --card: 255 255 255;
+    --card-foreground: 9 11 12;
+    --popover: 255 255 255;
+    --popover-foreground: 9 11 12;
+    --primary: 20 71 230;
+    --primary-foreground: 239 246 255;
+    --secondary: 244 244 245;
+    --secondary-foreground: 24 24 27;
+    --muted: 241 243 243;
+    --muted-foreground: 103 120 124;
+    --accent: 241 243 243;
+    --accent-foreground: 22 27 29;
+    --destructive: 231 0 11;
+    --destructive-foreground: 250 250 250;
+    --border: 227 231 232;
+    --input: 227 231 232;
+    --ring: 156 168 171;
+    --chart-1: 208 214 216;
+    --chart-2: 103 120 124;
+    --chart-3: 75 88 91;
+    --chart-4: 57 68 71;
+    --chart-5: 34 41 43;
+    --radius: 0.875rem;
+    --sidebar: 249 251 251;
+    --sidebar-foreground: 9 11 12;
+    --sidebar-primary: 21 93 252;
+    --sidebar-primary-foreground: 239 246 255;
+    --sidebar-accent: 241 243 243;
+    --sidebar-accent-foreground: 22 27 29;
+    --sidebar-border: 227 231 232;
+    --sidebar-ring: 156 168 171;
+  }
+
+  .dark:root {
+    --background: 9 11 12;
+    --foreground: 249 251 251;
+    --card: 22 27 29;
+    --card-foreground: 249 251 251;
+    --popover: 22 27 29;
+    --popover-foreground: 249 251 251;
+    --primary: 25 60 184;
+    --primary-foreground: 239 246 255;
+    --secondary: 39 39 42;
+    --secondary-foreground: 250 250 250;
+    --muted: 34 41 43;
+    --muted-foreground: 156 168 171;
+    --accent: 34 41 43;
+    --accent-foreground: 249 251 251;
+    --destructive: 255 100 103;
+    --destructive-foreground: 250 250 250;
+    --border: 255 255 255 / 0.1;
+    --input: 255 255 255 / 0.15;
+    --ring: 103 120 124;
+    --chart-1: 208 214 216;
+    --chart-2: 103 120 124;
+    --chart-3: 75 88 91;
+    --chart-4: 57 68 71;
+    --chart-5: 34 41 43;
+    --sidebar: 22 27 29;
+    --sidebar-foreground: 249 251 251;
+    --sidebar-primary: 43 127 255;
+    --sidebar-primary-foreground: 239 246 255;
+    --sidebar-accent: 34 41 43;
+    --sidebar-accent-foreground: 249 251 251;
+    --sidebar-border: 255 255 255 / 0.1;
+    --sidebar-ring: 103 120 124;
+  }
+}
