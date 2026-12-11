@@ -1,18 +1,18 @@
+import Brand from "@/app/components/brand";
 import { ReactNode } from "react";
 import { Text, View } from "react-native";
-import Brand from "./brand";
 
-interface AuthShellProps {
+interface AuthHeaderProps {
   title: string;
   description: string;
   children?: ReactNode;
 }
 
-export default function AuthShell({
+export const AuthHeader = ({
   title,
   description,
   children,
-}: AuthShellProps) {
+}: AuthHeaderProps) => {
   return (
     <View className="items-center mb-10">
       <Brand />
@@ -26,4 +26,4 @@ export default function AuthShell({
       {children}
     </View>
   );
-}
+};
