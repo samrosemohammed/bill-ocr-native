@@ -1,5 +1,3 @@
-import { SignUpInput, signUpSchema } from "@/schemas/auth";
-
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useRouter } from "expo-router";
 import { Controller, useForm } from "react-hook-form";
@@ -11,6 +9,7 @@ import { AuthCTA } from "../components/auth-cta";
 import { AuthHeader } from "../components/auth-header";
 import { AuthInput } from "../components/auth-input";
 import { AuthWrapper } from "../components/auth-wrapper";
+import { SignUpInput, signUpSchema } from "../schemas/auth.schema";
 import { authService } from "../services/auth.service";
 
 export default function RegisterScreen() {
