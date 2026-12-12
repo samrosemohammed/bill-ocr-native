@@ -33,6 +33,14 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Bill OCR uses the camera to photograph your bills.",
+          "photosPermission": "Bill OCR reads bills you choose from your photos.",
+          "microphonePermission": false
+        }
       ]
     ],
     "experiments": {

@@ -8,9 +8,9 @@ import { AuthButton } from "../components/auth-button";
 import { AuthHeader } from "../components/auth-header";
 import { AuthInput } from "../components/auth-input";
 
-import { LoginInput, loginSchema } from "@/schemas/auth";
 import { AuthCTA } from "../components/auth-cta";
 import { AuthWrapper } from "../components/auth-wrapper";
+import { LoginInput, loginSchema } from "../schemas/auth.schema";
 import { authService } from "../services/auth.service";
 
 export default function LoginScreen() {
